@@ -1,0 +1,336 @@
+# 03 · Exercícios com pesos livres
+
+> Halteres, barras, anilhas e kettlebells. Gerado em 2026-12-21.
+
+### Braços
+
+- **EX-BICEPS-001 · Rosca direta com barra** (Barbell Curl) · Barras e anilhas · Bíceps braquial · Flexão de cotovelo · Iniciante
+  - Flexão de cotovelo clássica para bíceps; a versão com barra W tende a ser mais confortável para punhos.
+  - Fonte: [ExRx · Upper Arm Exercises](https://exrx.net/Lists/ExList/ArmWt)
+- **EX-BICEPS-002 · Rosca com barra W** (EZ-bar Curl) · Barras e anilhas · Bíceps braquial · Flexão de cotovelo · Iniciante
+  - Rosca em barra W: pegada semipronada que reduz tensão no punho e no cotovelo.
+  - Fonte: [ExRx · Upper Arm Exercises](https://exrx.net/Lists/ExList/ArmWt)
+- **EX-BICEPS-003 · Rosca alternada com halteres** (Alternating Dumbbell Curl) · Halteres · Bíceps braquial · Flexão de cotovelo · Iniciante
+  - Rosca unilateral alternada, com supinação do antebraço durante a subida.
+  - Fonte: [ExRx · Upper Arm Exercises](https://exrx.net/Lists/ExList/ArmWt)
+- **EX-BICEPS-004 · Rosca inclinada com halteres** (Incline Dumbbell Curl) · Halteres · Bíceps braquial · Flexão de cotovelo · Intermediário
+  - Rosca com os braços atrás do tronco, que alonga mais o bíceps na posição inicial.
+  - Fonte: [ExRx · Upper Arm Exercises](https://exrx.net/Lists/ExList/ArmWt)
+- **EX-BICEPS-008 · Rosca concentrada** (Concentration Curl) · Halteres · Bíceps braquial · Flexão de cotovelo · Iniciante
+  - Rosca unilateral com o cotovelo apoiado, muito usada para isolar o pico do bíceps.
+  - Fonte: [ExRx · Upper Arm Exercises](https://exrx.net/Lists/ExList/ArmWt)
+- **EX-BICEPS-009 · Rosca martelo** (Hammer Curl) · Halteres · Braquial · Flexão de cotovelo · Iniciante
+  - Flexão de cotovelo com pegada neutra, que privilegia braquial e braquiorradial.
+  - Fonte: [ExRx · Upper Arm Exercises](https://exrx.net/Lists/ExList/ArmWt)
+- **EX-TRICEPS-002 · Tríceps testa** (Lying Triceps Extension) · Barras e anilhas · Tríceps braquial · Extensão de cotovelo · Intermediário
+  - Extensão de cotovelo deitado, com grande alongamento da cabeça longa do tríceps.
+  - Fonte: [ExRx · Upper Arm Exercises](https://exrx.net/Lists/ExList/ArmWt)
+- **EX-TRICEPS-004 · Supino com pegada fechada** (Close-Grip Bench Press) · Barras e anilhas · Tríceps braquial · Empurrar horizontal, Extensão de cotovelo · Intermediário
+  - Supino com pegada mais fechada, que aumenta a participação do tríceps; continua sendo um exercício de peito e ombro também.
+  - Fonte: [ExRx · Upper Arm Exercises](https://exrx.net/Lists/ExList/ArmWt)
+- **EX-TRICEPS-006 · Coice de tríceps** (Dumbbell Kickback) · Halteres · Tríceps braquial · Extensão de cotovelo · Iniciante
+  - Extensão de cotovelo com o braço atrás do tronco, enfatizando a contração do tríceps.
+  - Fonte: [ExRx · Upper Arm Exercises](https://exrx.net/Lists/ExList/ArmWt)
+- **EX-TRICEPS-008 · Tríceps francês com halter** (Overhead Dumbbell Triceps Extension) · Halteres · Tríceps braquial · Extensão de cotovelo · Iniciante
+  - Extensão de cotovelo acima da cabeça com halter, alongando a cabeça longa do tríceps.
+  - Fonte: [ExRx · Upper Arm Exercises](https://exrx.net/Lists/ExList/ArmWt)
+- **EX-ANTEBRACO-001 · Rosca de punho** (Wrist Curl) · Halteres · Flexores do antebraço · Flexão de cotovelo · Iniciante
+  - Flexão do punho com o antebraço apoiado, focada nos flexores do antebraço.
+  - Fonte: [ExRx · Upper Arm Exercises](https://exrx.net/Lists/ExList/ArmWt)
+- **EX-ANTEBRACO-002 · Rosca de punho inversa** (Reverse Wrist Curl) · Halteres · Extensores do antebraço · Flexão de cotovelo · Iniciante
+  - Extensão do punho, focada nos extensores do antebraço.
+  - Fonte: [ExRx · Upper Arm Exercises](https://exrx.net/Lists/ExList/ArmWt)
+- **EX-ANTEBRACO-003 · Rosca inversa** (Reverse Curl) · Barras e anilhas · Braquiorradial · Flexão de cotovelo · Iniciante
+  - Flexão de cotovelo com pegada pronada, enfatizando braquiorradial e extensores do antebraço.
+  - Fonte: [ExRx · Upper Arm Exercises](https://exrx.net/Lists/ExList/ArmWt)
+- **EX-BICEPS-010 · Rosca spider** (Spider Curl) · Halteres · Bíceps braquial · Flexão de cotovelo · Intermediário
+  - Rosca com o peito apoiado e os braços na vertical, enfatizando o pico do bíceps.
+  - Fonte: [ExRx · Upper Arm Exercises](https://exrx.net/Lists/ExList/ArmWt)
+- **EX-BICEPS-011 · Rosca martelo cruzada** (Cross-Body Hammer Curl) · Halteres · Braquial · Flexão de cotovelo · Iniciante
+  - Rosca martelo cruzando o corpo, com foco em braquial e antebraço.
+  - Fonte: [ExRx · Upper Arm Exercises](https://exrx.net/Lists/ExList/ArmWt)
+- **EX-BICEPS-012 · Rosca direta com halteres** (Dumbbell Biceps Curl) · Halteres · Bíceps braquial · Flexão de cotovelo · Iniciante
+  - Flexão de cotovelo com halteres, com supinação natural durante a subida.
+  - Fonte: [ExRx · Upper Arm Exercises](https://exrx.net/Lists/ExList/ArmWt)
+- **EX-BICEPS-013 · Rosca Scott com barra EZ** (EZ-Bar Preacher Curl) · Barras e anilhas · Bíceps braquial · Flexão de cotovelo · Intermediário
+  - Rosca no banco Scott com barra EZ, limitando o impulso do tronco.
+  - Fonte: [ExRx · Upper Arm Exercises](https://exrx.net/Lists/ExList/ArmWt)
+- **EX-BICEPS-015 · Rosca de punho no banco** (Bench Wrist Curl) · Barras e anilhas · Flexores do antebraço · Flexão de cotovelo · Iniciante
+  - Flexão de punho com o antebraço apoiado, isolando os flexores.
+  - Fonte: [ExRx · Upper Arm Exercises](https://exrx.net/Lists/ExList/ArmWt)
+- **EX-TRICEPS-012 · Tríceps testa com halteres** (Dumbbell Skull Crusher) · Halteres · Tríceps braquial · Extensão de cotovelo · Intermediário
+  - Extensão de cotovelo deitado com halteres, com mãos em pegada neutra.
+  - Fonte: [ExRx · Upper Arm Exercises](https://exrx.net/Lists/ExList/ArmWt)
+- **EX-TRICEPS-013 · Tríceps francês unilateral** (Single-Arm Overhead Dumbbell Extension) · Halteres · Tríceps braquial · Extensão de cotovelo · Intermediário
+  - Extensão overhead unilateral, alongando a cabeça longa do tríceps.
+  - Fonte: [ExRx · Upper Arm Exercises](https://exrx.net/Lists/ExList/ArmWt)
+- **EX-TRICEPS-016 · Extensão overhead com barra** (Barbell Overhead Triceps Extension) · Barras e anilhas · Tríceps braquial · Extensão de cotovelo · Intermediário
+  - Extensão de cotovelo acima da cabeça com barra, alongando o tríceps.
+  - Fonte: [ExRx · Upper Arm Exercises](https://exrx.net/Lists/ExList/ArmWt)
+- **EX-ANTEBRACO-005 · Rosca de punho com halteres** (Dumbbell Wrist Curl) · Halteres · Flexores do antebraço · Flexão de cotovelo · Iniciante
+  - Flexão de punho com halteres, isolando os flexores do antebraço.
+  - Fonte: [ExRx · Upper Arm Exercises](https://exrx.net/Lists/ExList/ArmWt)
+- **EX-ANTEBRACO-006 · Extensão de punho com halteres** (Dumbbell Wrist Extension) · Halteres · Extensores do antebraço · Extensão de cotovelo · Iniciante
+  - Extensão de punho com halteres, trabalhando os extensores do antebraço.
+  - Fonte: [ExRx · Upper Arm Exercises](https://exrx.net/Lists/ExList/ArmWt)
+- **EX-ANTEBRACO-007 · Rosca inversa com barra EZ** (EZ-Bar Reverse Curl) · Barras e anilhas · Braquiorradial · Flexão de cotovelo · Iniciante
+  - Rosca com pegada pronada na barra EZ, com foco em braquiorradial.
+  - Fonte: [ExRx · Upper Arm Exercises](https://exrx.net/Lists/ExList/ArmWt)
+- **EX-ANTEBRACO-008 · Supinação/pronção com martelo** (Hammer Wrist Supination/Pronation) · Halteres · Braquiorradial · Rotação · Iniciante
+  - Rotação do antebraço com martelo, trabalhando supinação e pronação.
+  - Fonte: [ExRx · Upper Arm Exercises](https://exrx.net/Lists/ExList/ArmWt)
+
+### Core
+
+- **EX-CORPO-002 · Turkish get-up** (Turkish Get-up) · Kettlebell · Transverso do abdômen · Estabilização, Agachar, Rotação · Avançado
+  - Sequência de transições do chão à posição em pé com carga acima do ombro: exige estabilidade, coordenação e controle do joelho em contato com o chão.
+  - Fonte: [NSCA · National Strength and Conditioning Association](https://www.nsca.com/)
+- **EX-ABDOMEN-025 · Rollout com barra** (Barbell Rollout) · Barras e anilhas · Reto abdominal · Estabilização · Avançado
+  - Extensão do tronco com a barra rolando à frente, exigindo anti-extensão.
+  - Fonte: [ExRx · Waist Exercises](https://exrx.net/Lists/ExList/WaistWt)
+- **EX-ABDOMEN-026 · Side bend com halter** (Dumbbell Side Bend) · Halteres · Oblíquos · Rotação · Iniciante
+  - Flexão lateral do tronco com halter, trabalhando oblíquos.
+  - Fonte: [ExRx · Waist Exercises](https://exrx.net/Lists/ExList/WaistWt)
+- **EX-FUNCIONAL-009 · Carregamento frontal duplo** (Double Front Rack Carry) · Halteres · Reto abdominal · Transporte de carga · Intermediário
+  - Caminhada com dois halteres na posição frontal, exigindo tronco firme.
+  - Fonte: [ExRx · Exercise Directory](https://exrx.net/Lists/Directory)
+
+### Costas
+
+- **EX-COSTAS-005 · Remada curvada com barra** (Barbell Bent-over Row) · Barras e anilhas · Latíssimo do dorso · Puxar horizontal, Dobradiça de quadril · Intermediário
+  - Puxar horizontal com barra em posição de dobradiça: exige estabilização de tronco e é um dos grandes construtores de costas.
+  - Fonte: [ExRx · Back Exercises](https://exrx.net/Lists/ExList/BackWt)
+- **EX-COSTAS-006 · Remada unilateral com halter** (One-arm Dumbbell Row) · Halteres · Latíssimo do dorso · Puxar horizontal · Iniciante
+  - Remada unilateral apoiada, que reduz a exigência de estabilização e permite amplitude maior por lado.
+  - Fonte: [ExRx · Back Exercises](https://exrx.net/Lists/ExList/BackWt)
+- **EX-COSTAS-017 · Encolhimento de ombros com halteres** (Dumbbell Shrug) · Halteres · Trapézio · Elevação escapular · Iniciante
+  - Elevação escapular com carga, focada na porção superior do trapézio.
+  - Fonte: [ExRx · Back Exercises](https://exrx.net/Lists/ExList/BackWt)
+- **EX-COSTAS-018 · Encolhimento de ombros com barra** (Barbell Shrug) · Barras e anilhas · Trapézio · Elevação escapular · Iniciante
+  - Elevação escapular com barra, com possibilidade de usar trap bar em vez da barra reta.
+  - Fonte: [ExRx · Back Exercises](https://exrx.net/Lists/ExList/BackWt)
+- **EX-COSTAS-019 · Remada cavalinho (T-bar)** (T-Bar Row) · Barras e anilhas · Latíssimo do dorso · Puxar horizontal · Intermediário
+  - Remada com barra em T, com o tronco inclinado e apoio próximo ao peito.
+  - Fonte: [ExRx · Back Exercises](https://exrx.net/Lists/ExList/BackWt)
+- **EX-COSTAS-021 · Remada sentado com barra** (Seated Barbell Row) · Barras e anilhas · Latíssimo do dorso · Puxar horizontal · Intermediário
+  - Remada sentado com barra, permitindo foco nas costas com o tronco mais estável.
+  - Fonte: [ExRx · Back Exercises](https://exrx.net/Lists/ExList/BackWt)
+- **EX-COSTAS-022 · Remada Meadows** (Meadows Row) · Barras e anilhas · Latíssimo do dorso · Puxar horizontal · Avançado
+  - Remada unilateral com barra presa em um canto, em posição escalonada.
+  - Fonte: [ExRx · Back Exercises](https://exrx.net/Lists/ExList/BackWt)
+- **EX-COSTAS-023 · Remada com kettlebell** (Kettlebell Row) · Kettlebell · Latíssimo do dorso · Puxar horizontal · Intermediário
+  - Remada unilateral com kettlebell, com pegada mais neutra e estabilidade do tronco.
+  - Fonte: [ExRx · Back Exercises](https://exrx.net/Lists/ExList/BackWt)
+- **EX-FUNCIONAL-008 · Mala unilateral (suitcase carry)** (Suitcase Carry) · Halteres · Quadrado lombar · Transporte de carga · Iniciante
+  - Caminhada carregando peso de um lado só, resistindo à inclinação lateral.
+  - Fonte: [ExRx · Exercise Directory](https://exrx.net/Lists/Directory)
+
+### Ombros
+
+- **EX-OMBROS-001 · Desenvolvimento militar com barra** (Overhead Barbell Press) · Barras e anilhas · Deltoide anterior · Empurrar vertical, Estabilização · Intermediário
+  - Empurrar vertical com barra: constrói força de ombro e exige estabilização de tronco quando feito em pé.
+  - Fonte: [ExRx · Shoulder Exercises](https://exrx.net/Lists/ExList/ShouldWt)
+- **EX-OMBROS-002 · Desenvolvimento sentado com halteres** (Seated Dumbbell Shoulder Press) · Halteres · Deltoide anterior · Empurrar vertical · Iniciante
+  - Empurrar vertical sentado, mais estável que o militar em pé e fácil de ajustar a amplitude por lado.
+  - Fonte: [ExRx · Shoulder Exercises](https://exrx.net/Lists/ExList/ShouldWt)
+- **EX-OMBROS-003 · Desenvolvimento Arnold** (Arnold Press) · Halteres · Deltoide anterior · Empurrar vertical, Rotação · Intermediário
+  - Desenvolvimento com rotação do antebraço: começa com pegada supinada e gira para pronada ao subir.
+  - Fonte: [ExRx · Shoulder Exercises](https://exrx.net/Lists/ExList/ShouldWt)
+- **EX-OMBROS-005 · Elevação lateral com halteres** (Dumbbell Lateral Raise) · Halteres · Deltoide lateral · Empurrar vertical · Iniciante
+  - Abdução do ombro com halteres, o isolamento mais comum do deltoide lateral; carga leve costuma ser mais eficaz que impulso.
+  - Fonte: [ExRx · Shoulder Exercises](https://exrx.net/Lists/ExList/ShouldWt)
+- **EX-OMBROS-008 · Elevação frontal** (Front Raise) · Halteres · Deltoide anterior · Empurrar vertical · Iniciante
+  - Flexão do ombro com carga à frente, focada no deltoide anterior.
+  - Fonte: [ExRx · Shoulder Exercises](https://exrx.net/Lists/ExList/ShouldWt)
+- **EX-OMBROS-011 · Remada alta** (Upright Row) · Barras e anilhas · Deltoide lateral · Puxar vertical, Elevação escapular · Intermediário
+  - Puxar vertical com os cotovelos acima das mãos; popular para trapézio e deltoide lateral, mas discutida por impacto no ombro.
+  - Fonte: [ExRx · Shoulder Exercises](https://exrx.net/Lists/ExList/ShouldWt)
+- **EX-OMBROS-012 · Elevação em Y** (Y Raise) · Halteres · Deltoide lateral · Empurrar vertical, Retração escapular · Iniciante
+  - Elevação em diagonal que enfatiza a porção lateral do ombro e o trapézio inferior.
+  - Fonte: [ExRx · Shoulder Exercises](https://exrx.net/Lists/ExList/ShouldWt)
+- **EX-OMBROS-013 · Crucifixo inverso com halteres** (Bent-Over Dumbbell Reverse Fly) · Halteres · Deltoide posterior · Puxar horizontal · Iniciante
+  - Abertura de braços com o tronco inclinado, focada no deltoide posterior.
+  - Fonte: [ExRx · Shoulder Exercises](https://exrx.net/Lists/ExList/ShouldWt)
+- **EX-OMBROS-015 · Desenvolvimento em pé com halteres** (Standing Dumbbell Shoulder Press) · Halteres · Deltoide anterior · Empurrar vertical · Intermediário
+  - Empurrar vertical em pé com halteres, exigindo estabilidade do tronco.
+  - Fonte: [ExRx · Shoulder Exercises](https://exrx.net/Lists/ExList/ShouldWt)
+- **EX-OMBROS-017 · Push press** (Push Press) · Barras e anilhas · Deltoide anterior · Empurrar vertical · Avançado
+  - Desenvolvimento com impulso de pernas, permitindo mais carga acima da cabeça.
+  - Fonte: [ExRx · Shoulder Exercises](https://exrx.net/Lists/ExList/ShouldWt)
+- **EX-OMBROS-019 · Elevação lateral inclinada** (Incline Lateral Raise) · Halteres · Deltoide lateral · Empurrar vertical · Intermediário
+  - Elevação lateral com o tronco apoiado, alongando o deltoide lateral.
+  - Fonte: [ExRx · Shoulder Exercises](https://exrx.net/Lists/ExList/ShouldWt)
+- **EX-OMBROS-020 · Elevação lateral deitado** (Lying Lateral Raise) · Halteres · Deltoide lateral · Empurrar vertical · Intermediário
+  - Elevação lateral deitado, com amplitude controlada e foco no ombro.
+  - Fonte: [ExRx · Shoulder Exercises](https://exrx.net/Lists/ExList/ShouldWt)
+- **EX-OMBROS-022 · Elevação frontal com barra** (Barbell Front Raise) · Barras e anilhas · Deltoide anterior · Empurrar vertical · Intermediário
+  - Elevação frontal com barra, trabalhando o deltoide anterior.
+  - Fonte: [ExRx · Shoulder Exercises](https://exrx.net/Lists/ExList/ShouldWt)
+- **EX-OMBROS-026 · Desenvolvimento Z-press** (Z Press) · Barras e anilhas · Deltoide anterior · Empurrar vertical · Avançado
+  - Desenvolvimento sentado no chão sem apoio das costas, exigindo muito core.
+  - Fonte: [ExRx · Shoulder Exercises](https://exrx.net/Lists/ExList/ShouldWt)
+- **EX-FUNCIONAL-012 · Kettlebell press** (Kettlebell Press) · Kettlebell · Deltoide anterior · Empurrar vertical · Intermediário
+  - Empurrar vertical com kettlebell, exigindo estabilidade de ombro e core.
+  - Fonte: [ExRx · Exercise Directory](https://exrx.net/Lists/Directory)
+
+### Panturrilhas
+
+- **EX-PANTURRILHA-007 · Panturrilha unilateral com halter** (Single-Leg Dumbbell Calf Raise) · Halteres · Gastrocnêmio · Flexão plantar · Intermediário
+  - Elevação de panturrilha com uma perna, exigindo equilíbrio e controle.
+  - Fonte: [ExRx · Calf Exercises](https://exrx.net/Lists/ExList/CalfWt)
+- **EX-PANTURRILHA-008 · Panturrilha com barra** (Barbell Calf Raise) · Barras e anilhas · Gastrocnêmio · Flexão plantar · Intermediário
+  - Elevação de panturrilha em pé com barra, com boa possibilidade de progressão.
+  - Fonte: [ExRx · Calf Exercises](https://exrx.net/Lists/ExList/CalfWt)
+- **EX-PANTURRILHA-011 · Elevação de panturrilha sentado com barra** (Seated Barbell Calf Raise) · Barras e anilhas · Sóleo · Flexão plantar · Iniciante
+  - Elevação de panturrilha sentado, com os joelhos flexionados e foco no sóleo.
+  - Fonte: [ExRx · Calf Exercises](https://exrx.net/Lists/ExList/CalfWt)
+
+### Peito
+
+- **EX-PEITO-001 · Supino reto com barra** (Barbell Bench Press) · Barras e anilhas · Peitoral maior · Empurrar horizontal · Intermediário
+  - Empurrar horizontal clássico com barra, o exercício mais estudado para força e hipertrofia de peitoral, tríceps e deltoide anterior.
+  - Fonte: [ExRx · Chest Exercises](https://exrx.net/Lists/ExList/ChestWt)
+- **EX-PEITO-002 · Supino inclinado com barra** (Incline Barbell Bench Press) · Barras e anilhas · Peitoral maior · Empurrar horizontal, Empurrar vertical · Intermediário
+  - Variação inclinada do supino que desloca a ênfase para as fibras claviculares do peitoral e aumenta a participação do deltoide anterior.
+  - Fonte: [ExRx · Chest Exercises](https://exrx.net/Lists/ExList/ChestWt)
+- **EX-PEITO-003 · Supino declinado com barra** (Decline Barbell Bench Press) · Barras e anilhas · Peitoral maior · Empurrar horizontal · Intermediário
+  - Variação com o tronco declinado, que aumenta a ênfase nas fibras esternais do peitoral e reduz a exigência do ombro frontal.
+  - Fonte: [ExRx · Chest Exercises](https://exrx.net/Lists/ExList/ChestWt)
+- **EX-PEITO-004 · Supino reto com halteres** (Dumbbell Bench Press) · Halteres · Peitoral maior · Empurrar horizontal · Intermediário
+  - Empurrar com halteres: maior amplitude e liberdade articular que a barra, com mais estabilização por lado.
+  - Fonte: [ExRx · Chest Exercises](https://exrx.net/Lists/ExList/ChestWt)
+- **EX-PEITO-005 · Supino inclinado com halteres** (Incline Dumbbell Press) · Halteres · Peitoral maior · Empurrar horizontal, Empurrar vertical · Intermediário
+  - Supino inclinado com halteres, com ênfase nas fibras claviculares e maior liberdade de trajetória.
+  - Fonte: [ExRx · Chest Exercises](https://exrx.net/Lists/ExList/ChestWt)
+- **EX-PEITO-006 · Crucifixo com halteres** (Dumbbell Fly) · Halteres · Peitoral maior · Empurrar horizontal · Intermediário
+  - Isolamento do peitoral com cotovelos levemente flexionados, priorizando adução horizontal do ombro em vez de extensão do cotovelo.
+  - Fonte: [ExRx · Chest Exercises](https://exrx.net/Lists/ExList/ChestWt)
+- **EX-PEITO-016 · Pullover com halter** (Dumbbell Pullover) · Halteres · Peitoral maior · Empurrar horizontal · Intermediário
+  - Extensão de ombro deitado com halter, muito usada para peitoral e serrátil; também lista o latíssimo como sinergista.
+  - Fonte: [ExRx · Chest Exercises](https://exrx.net/Lists/ExList/ChestWt)
+- **EX-PEITO-017 · Supino declinado com halteres** (Decline Dumbbell Bench Press) · Halteres · Peitoral maior · Empurrar horizontal · Intermediário
+  - Supino com halteres em banco declinado, com ênfase na porção inferior do peitoral e maior amplitude.
+  - Fonte: [ExRx · Chest Exercises](https://exrx.net/Lists/ExList/ChestWt)
+- **EX-PEITO-018 · Crucifixo inclinado com halteres** (Incline Dumbbell Fly) · Halteres · Peitoral maior · Empurrar horizontal · Intermediário
+  - Abertura de braços com halteres no banco inclinado, focada na porção superior do peitoral.
+  - Fonte: [ExRx · Chest Exercises](https://exrx.net/Lists/ExList/ChestWt)
+- **EX-PEITO-019 · Crucifixo declinado com halteres** (Decline Dumbbell Fly) · Halteres · Peitoral maior · Empurrar horizontal · Intermediário
+  - Abertura de braços no banco declinado, com ênfase na porção inferior do peitoral.
+  - Fonte: [ExRx · Chest Exercises](https://exrx.net/Lists/ExList/ChestWt)
+- **EX-PEITO-020 · Supino no chão com halteres** (Floor Dumbbell Press) · Halteres · Peitoral maior · Empurrar horizontal · Intermediário
+  - Supino com halteres no chão: o solo limita a amplitude e reduz a exigência do ombro.
+  - Fonte: [ExRx · Chest Exercises](https://exrx.net/Lists/ExList/ChestWt)
+- **EX-PEITO-021 · Supino no chão com barra** (Floor Barbell Press) · Barras e anilhas · Peitoral maior · Empurrar horizontal · Intermediário
+  - Supino com barra no chão, com amplitude limitada pelo contato dos cotovelos no solo.
+  - Fonte: [ExRx · Chest Exercises](https://exrx.net/Lists/ExList/ChestWt)
+- **EX-PEITO-022 · Supino com pegada neutra** (Neutral-Grip Dumbbell Press) · Halteres · Peitoral maior · Empurrar horizontal · Iniciante
+  - Supino com halteres em pegada neutra, geralmente mais confortável para o ombro.
+  - Fonte: [ExRx · Chest Exercises](https://exrx.net/Lists/ExList/ChestWt)
+- **EX-PEITO-023 · Supino unilateral com halter** (Single-Arm Dumbbell Bench Press) · Halteres · Peitoral maior · Empurrar horizontal · Intermediário
+  - Supino com um braço por vez, exigindo mais controle do tronco e do ombro.
+  - Fonte: [ExRx · Chest Exercises](https://exrx.net/Lists/ExList/ChestWt)
+
+### Quadril e pernas
+
+- **EX-QUADRICEPS-001 · Agachamento livre com barra** (Barbell Back Squat) · Barras e anilhas · Quadríceps · Agachar · Intermediário
+  - Padrão fundamental de agachar com carga. O joelho é solicitado pela flexão e extensão sob carga, por isso é exercício de força de membros inferiores.
+  - Fonte: [ExRx · Thigh Exercises](https://exrx.net/Lists/ExList/ThighWt)
+- **EX-QUADRICEPS-002 · Agachamento frontal** (Front Squat) · Barras e anilhas · Quadríceps · Agachar · Avançado
+  - Agachamento com barra à frente: tronco mais ereto e maior ênfase no quadríceps, com mais exigência de mobilidade de punho e ombro.
+  - Fonte: [ExRx · Thigh Exercises](https://exrx.net/Lists/ExList/ThighWt)
+- **EX-QUADRICEPS-003 · Agachamento goblet** (Goblet Squat) · Halteres · Quadríceps · Agachar · Iniciante
+  - Agachamento com peso à frente do peito: fácil de aprender, bom para mobilidade de quadril e controle do tronco.
+  - Fonte: [ExRx · Thigh Exercises](https://exrx.net/Lists/ExList/ThighWt)
+- **EX-QUADRICEPS-009 · Agachamento búlgaro** (Bulgarian Split Squat) · Halteres · Quadríceps · Agachar, Estabilização · Intermediário
+  - Agachamento unilateral com o pé de trás apoiado; grande demanda de quadril e equilíbrio, com carga menor que o agachamento bilateral.
+  - Fonte: [ExRx · Thigh Exercises](https://exrx.net/Lists/ExList/ThighWt)
+- **EX-QUADRICEPS-010 · Afundo caminhando** (Walking Lunge) · Halteres · Quadríceps · Agachar, Estabilização · Intermediário
+  - Afundo em movimento: alterna pernas e exige equilíbrio, coordenação e controle do joelho.
+  - Fonte: [ExRx · Thigh Exercises](https://exrx.net/Lists/ExList/ThighWt)
+- **EX-POSTERIOR-001 · Levantamento terra** (Barbell Deadlift) · Barras e anilhas · Glúteo máximo · Dobradiça de quadril, Agachar · Avançado
+  - Padrão de dobradiça de quadril com barra no chão: recruta praticamente toda a cadeia posterior e exige muita estabilidade de tronco.
+  - Fonte: [ExRx · Hip Exercises](https://exrx.net/Lists/ExList/HipsWt)
+- **EX-POSTERIOR-002 · Stiff / levantamento romeno** (Romanian Deadlift) · Barras e anilhas · Isquiotibiais · Dobradiça de quadril · Intermediário
+  - Dobradiça de quadril com joelhos levemente flexionados, focada no alongamento e força dos isquiotibiais.
+  - Fonte: [ExRx · Thigh Exercises](https://exrx.net/Lists/ExList/ThighWt)
+- **EX-POSTERIOR-003 · Stiff-leg deadlift** (Stiff-leg Deadlift) · Barras e anilhas · Isquiotibiais · Dobradiça de quadril · Intermediário
+  - Dobradiça de quadril com joelhos praticamente estendidos; diferencia-se do RDL pela menor flexão de joelho e maior alongamento.
+  - Fonte: [ExRx · Thigh Exercises](https://exrx.net/Lists/ExList/ThighWt)
+- **EX-POSTERIOR-008 · Good morning** (Good Morning) · Barras e anilhas · Isquiotibiais · Dobradiça de quadril, Estabilização · Intermediário
+  - Dobradiça de quadril com barra nas costas, que exige muito da lombar e dos isquiotibiais em alongamento.
+  - Fonte: [ExRx · Thigh Exercises](https://exrx.net/Lists/ExList/ThighWt)
+- **EX-GLUTEOS-001 · Elevação de quadril com barra (hip thrust)** (Barbell Hip Thrust) · Barras e anilhas · Glúteo máximo · Extensão de quadril · Intermediário
+  - Extensão de quadril com carga, o exercício mais usado para glúteo máximo. O joelho fica flexionado sob carga, então entra na regra de liberação.
+  - Fonte: [ExRx · Hip Exercises](https://exrx.net/Lists/ExList/HipsWt)
+- **EX-GLUTEOS-006 · Levantamento terra sumô** (Sumo Deadlift) · Barras e anilhas · Glúteo máximo · Dobradiça de quadril, Agachar · Avançado
+  - Terra com base larga e pés rodados, que aumenta a participação de adutores e quadríceps em relação ao terra convencional.
+  - Fonte: [ExRx · Hip Exercises](https://exrx.net/Lists/ExList/HipsWt)
+- **EX-CORPO-001 · Balanço com kettlebell** (Kettlebell Swing) · Kettlebell · Glúteo máximo · Dobradiça de quadril, Estabilização · Intermediário
+  - Dobradiça de quadril balística: o kettlebell sobe pela extensão do quadril, não por um agachamento ou elevação de braços.
+  - Fonte: [NSCA · National Strength and Conditioning Association](https://www.nsca.com/)
+- **EX-QUADRICEPS-013 · Agachamento sumô com halter** (Dumbbell Sumo Squat) · Halteres · Quadríceps · Agachar · Iniciante
+  - Agachamento com base ampla e halter entre as pernas, com mais ênfase em adutores e glúteos.
+  - Fonte: [ExRx · Thigh Exercises](https://exrx.net/Lists/ExList/ThighWt)
+- **EX-QUADRICEPS-015 · Afundo lateral** (Lateral Lunge) · Halteres · Adutores · Agachar · Intermediário
+  - Afundo para o lado, exigindo mobilidade de quadril e controle do joelho.
+  - Fonte: [ExRx · Thigh Exercises](https://exrx.net/Lists/ExList/ThighWt)
+- **EX-QUADRICEPS-016 · Afundo com barra** (Barbell Lunge) · Barras e anilhas · Quadríceps · Agachar · Intermediário
+  - Afundo com barra, combinando força unilateral e estabilidade.
+  - Fonte: [ExRx · Thigh Exercises](https://exrx.net/Lists/ExList/ThighWt)
+- **EX-QUADRICEPS-024 · Box squat** (Box Squat) · Barras e anilhas · Quadríceps · Agachar · Intermediário
+  - Agachamento até uma caixa, padronizando a amplitude e o controle do tronco.
+  - Fonte: [ExRx · Thigh Exercises](https://exrx.net/Lists/ExList/ThighWt)
+- **EX-QUADRICEPS-025 · Agachamento Zercher** (Zercher Squat) · Barras e anilhas · Quadríceps · Agachar · Avançado
+  - Agachamento com a barra nos cotovelos, exigindo muito core e posição ereta.
+  - Fonte: [ExRx · Thigh Exercises](https://exrx.net/Lists/ExList/ThighWt)
+- **EX-QUADRICEPS-029 · Subida no step com barra** (Barbell Step-Up) · Barras e anilhas · Quadríceps · Agachar · Intermediário
+  - Subida no step com barra, unindo força unilateral e controle do tronco.
+  - Fonte: [ExRx · Thigh Exercises](https://exrx.net/Lists/ExList/ThighWt)
+- **EX-QUADRICEPS-030 · Step-up lateral** (Lateral Step-Up) · Halteres · Glúteo médio · Agachar · Intermediário
+  - Subida lateral no step, com mais participação de glúteo médio e equilíbrio.
+  - Fonte: [ExRx · Thigh Exercises](https://exrx.net/Lists/ExList/ThighWt)
+- **EX-QUADRICEPS-031 · Agachamento com kettlebell frontal** (Kettlebell Front Squat) · Kettlebell · Quadríceps · Agachar · Intermediário
+  - Agachamento com kettlebell em posição frontal, mantendo o tronco ereto.
+  - Fonte: [ExRx · Thigh Exercises](https://exrx.net/Lists/ExList/ThighWt)
+- **EX-POSTERIOR-010 · Terra com trap bar** (Trap-Bar Deadlift) · Barras e anilhas · Glúteo máximo · Dobradiça de quadril · Intermediário
+  - Levantamento terra com barra hexagonal, com pegada neutra e tronco mais ereto.
+  - Fonte: [ExRx · Hip Exercises](https://exrx.net/Lists/ExList/HipsWt)
+- **EX-POSTERIOR-011 · Terra unilateral** (Single-Leg Deadlift) · Halteres · Glúteo máximo · Dobradiça de quadril · Avançado
+  - Terra com uma perna, exigindo equilíbrio e controle do quadril.
+  - Fonte: [ExRx · Hip Exercises](https://exrx.net/Lists/ExList/HipsWt)
+- **EX-POSTERIOR-012 · Stiff com halteres** (Dumbbell Romanian Deadlift) · Halteres · Isquiotibiais · Dobradiça de quadril · Intermediário
+  - Dobradiça de quadril com halteres, alongando isquiotibiais sob carga.
+  - Fonte: [ExRx · Hip Exercises](https://exrx.net/Lists/ExList/HipsWt)
+- **EX-POSTERIOR-013 · Stiff unilateral** (Single-Leg Romanian Deadlift) · Halteres · Isquiotibiais · Dobradiça de quadril · Avançado
+  - Stiff com uma perna, somando equilíbrio e estabilidade de quadril.
+  - Fonte: [ExRx · Hip Exercises](https://exrx.net/Lists/ExList/HipsWt)
+- **EX-POSTERIOR-014 · RDL com kettlebell** (Kettlebell Romanian Deadlift) · Kettlebell · Isquiotibiais · Dobradiça de quadril · Intermediário
+  - Levantamento romeno com kettlebell, com centro de gravidade à frente.
+  - Fonte: [ExRx · Hip Exercises](https://exrx.net/Lists/ExList/HipsWt)
+- **EX-FUNCIONAL-011 · Kettlebell clean** (Kettlebell Clean) · Kettlebell · Glúteo máximo · Puxar horizontal · Intermediário
+  - Puxada explosiva do kettlebell até a posição de rack, com extensão de quadril.
+  - Fonte: [ExRx · Exercise Directory](https://exrx.net/Lists/Directory)
+- **EX-FUNCIONAL-013 · Kettlebell snatch** (Kettlebell Snatch) · Kettlebell · Glúteo máximo · Puxar vertical · Avançado
+  - Puxada explosiva do kettlebell até acima da cabeça em um só movimento.
+  - Fonte: [ExRx · Exercise Directory](https://exrx.net/Lists/Directory)
+- **EX-FUNCIONAL-014 · Kettlebell front squat** (Kettlebell Front Squat) · Kettlebell · Quadríceps · Agachar · Intermediário
+  - Agachamento com kettlebell à frente, com tronco ereto e core ativo.
+  - Fonte: [ExRx · Exercise Directory](https://exrx.net/Lists/Directory)
+- **EX-FUNCIONAL-015 · Thruster com halteres** (Dumbbell Thruster) · Halteres · Quadríceps · Agachar, Empurrar vertical · Avançado
+  - Agachamento seguido de desenvolvimento, em um movimento contínuo e metabólico.
+  - Fonte: [ExRx · Exercise Directory](https://exrx.net/Lists/Directory)
+- **EX-FUNCIONAL-016 · Clean and press com barra** (Barbell Clean and Press) · Barras e anilhas · Glúteo máximo · Puxar horizontal, Empurrar vertical · Avançado
+  - Levantamento da barra até os ombros e desenvolvimento acima da cabeça.
+  - Fonte: [ExRx · Exercise Directory](https://exrx.net/Lists/Directory)
+- **EX-FUNCIONAL-017 · Snatch com barra** (Barbell Snatch) · Barras e anilhas · Glúteo máximo · Puxar vertical · Avançado
+  - Levantamento olímpico da barra do chão até acima da cabeça em um só movimento.
+  - Fonte: [ExRx · Exercise Directory](https://exrx.net/Lists/Directory)
+- **EX-FUNCIONAL-018 · Swing com halteres** (Dumbbell Swing) · Halteres · Glúteo máximo · Dobradiça de quadril · Intermediário
+  - Balanço com halter a partir da dobradiça de quadril, com foco em glúteos.
+  - Fonte: [ExRx · Exercise Directory](https://exrx.net/Lists/Directory)
+
+## Notas de nomenclatura
+
+- `Stiff` e `Romanian Deadlift` são próximos, mas não idênticos: o stiff mantém os joelhos quase estendidos; o RDL mantém flexão leve.
+- `Supino` (PT-BR) = `Bench Press` (EN). `Puxada` = `Pulldown`. `Afundo` = `Lunge`. `Elevação de quadril` = `Hip Thrust`.
+- `Kettlebell swing` é dobradiça de quadril balística, não agachamento.
